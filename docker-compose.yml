@@ -1,7 +1,7 @@
 services:
   weather-story:
-    container_name: weather-story
+    container_name: uhhidk
     build: .
     ports:
-      - "8501:8501"
+      - "8502:8501"
     restart: unless-stopped
